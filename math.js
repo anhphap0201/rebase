@@ -5,6 +5,6 @@ function cong(a, b) {
 }
 
 function tru(a, b) {
-  // Main: kiem tra gia tri duong
+  console.log("Thuc hien phep tru");
   return Math.abs(a - b);
 }
