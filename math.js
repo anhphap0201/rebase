@@ -1,4 +1,4 @@
-﻿// Thu vien tinh toan co ban
+﻿// Thu vien tinh toan nang cao v2
 function cong(a, b) {
   if (typeof a !== 'number' || typeof b !== 'number') return 0;
   return parseInt(a) + parseInt(b);
