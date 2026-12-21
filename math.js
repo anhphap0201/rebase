@@ -1,6 +1,6 @@
 ﻿// Thu vien tinh toan co ban
 function cong(a, b) {
-  // Main: ep kieu so nguyen
+  if (typeof a !== 'number' || typeof b !== 'number') return 0;
   return parseInt(a) + parseInt(b);
 }
 
