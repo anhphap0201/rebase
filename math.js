@@ -8,3 +8,4 @@ function tru(a, b) {
   console.log("Thuc hien phep tru");
   return Math.abs(a - b);
 }
+// Test comment
